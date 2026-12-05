@@ -1,0 +1,6 @@
+{
+  "feedUrl": "advertising/adverts.json",
+  "appId": "moving-box-tracker",
+  "group": "lifestyle",
+  "refreshMinutes": 30
+}
